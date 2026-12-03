@@ -21,8 +21,6 @@ Finding relevant European funding and institutional programs often requires navi
 
 ## Tech Stack
 
-> *Update this section to reflect your exact dependencies.*
-
 - **Frontend:** Next.js / React / TypeScript / Tailwind CSS
 - **Data & State:** Client-side / API search, filtering, and sorting pipeline
 - **Deployment:** GitHub / Vercel
